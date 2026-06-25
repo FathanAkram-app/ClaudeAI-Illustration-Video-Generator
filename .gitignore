@@ -1,0 +1,12 @@
+node_modules/
+.venv-tts/
+tts-models/
+out/
+generated/
+.env
+*.log
+.DS_Store
+.videogen-system-*.txt
+.videogen-narration-*.txt
+.videogen-tts-*.ps1
+public/voiceover.wav

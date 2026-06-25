@@ -1,0 +1,26 @@
+{
+  "name": "illustration-video-generator",
+  "version": "1.0.0",
+  "description": "Generate motion-graphics videos from plain-English descriptions using Claude + Remotion.",
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.mjs",
+    "studio": "remotion studio",
+    "render": "remotion render GeneratedVideo out/video.mp4",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0",
+    "@remotion/cli": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  }
+}
